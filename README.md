@@ -1,4 +1,4 @@
-# Route Optimization Engine 🚗
+# Route Optimization Engine 
 
 A **C++ graph-based route optimization system** that computes the shortest path between locations using **Dijkstra and A* algorithms**.
 
@@ -62,7 +62,7 @@ g++ main.cpp Graph.cpp Dijkstra.cpp AStar.cpp RouteEngine.cpp -o route
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 ```
 ./route
